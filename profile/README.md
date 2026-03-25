@@ -2,7 +2,7 @@
 
 **Modular interaction platform for building real-time creative systems.**
 
-OpenBlocks connects physical inputs, digital media, and software through a simple, extensible ecosystem.
+OpenBlocks connects physical nodes(inputs and output), digital signal mapping through a simple, extensible ecosystem.
 
 ---
 
@@ -11,24 +11,26 @@ OpenBlocks connects physical inputs, digital media, and software through a simpl
 OpenBlocks is a system for creating interactive experiences using:
 
 - Modular hardware nodes (sensors, controllers, outputs)
-- PatchWork — node-based software for mapping and control
-- Open communication between devices and systems
+- PatchWork - node-based software for mapping and control
+- Communication through multiple protocols 
 
 ---
 
 
 ## Vision
 
-To make building interactive systems simple, modular, and accessible.
+Make it easy for makers.
+To make building interactive systems simple, modular and accessible.
 
 ---
 
 ## What You Can Build
 
+- Physical computing prototypes
 - Interactive installations  
-- Experimental interfaces  
-- Media art systems  
-- Physical computing prototypes  
+- Experimental interfaces
+- Media art systems
+
 
 ---
 
